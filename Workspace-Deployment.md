@@ -2,6 +2,7 @@ Before following these steps, make sure you have downloaded the Workspace from G
 
 ### Create Empty Placeholder Workspace
 Open the Workpace Documents / CWS tool and click the **plus** button to create a new Workspace .
+![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/New_Workspace.png)
 
 Give it a **Name** and **Description** of _AWP-Examples_, and click **Next**.
 
