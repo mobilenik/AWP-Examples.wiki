@@ -15,8 +15,11 @@ Enter a **Project Name** of _Shared Assets_, and a **Package Owner** of _Example
 On the final summary screen click **Create** to create the new Workspace.
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/New_Workspace_Step3.png)
 
-When the new Workspace opens up, click the **Synchronize All** button to create the folder structure on the file system of your development system. 
+When the new Workspace opens up, click the **Synchronize All** button to create the folder structure on the file system of your development system.   When done, click the **Close** button.
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/Synchronize.png)
 
 In Windows Explorer, navigate to the sync folder of your AppWorks Platform instance.  The path is <install_dir>/defaultInst\cws\sync\system\AWP-Examples
+
+Copy the contents of the Workspace from here into this folder, replacing anything in the existing _Shared Assets_ folder.  The file system should then look something like this.
+
 
