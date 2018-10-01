@@ -1,9 +1,9 @@
 # AppWorks Platform Examples Workspace
 The purpose of this AppWorks Platform Workspace is to give you a set of example projects that show how to configure specific business requirements that you may encounter, saving you time learning how to best use the tool while implementing your project.
 
-This Workspace will work on AppWorks Platform version 16.4.2 or above.  If you have an older version of AppWorks Platform or Process Suite installed, you will not be able to install the Workspace, but you will be able to rebuild the projects contained in it on your environment using the documentation in the 'Help' folder of each project.
+This Workspace will work on AppWorks Platform version 16.4.2 or above.  If you have an older version of AppWorks Platform or Process Suite installed, you will not be able to install the Workspace, but you will be able to rebuild the projects contained in it on your environment using the guides in the 'Documentation' folder.
 
-## Instruction on how to use
+## How to Deploy
 If you want you can clone this repository to your development machine using GitHub Desktop, or simply download it as a Zip file and then expand it onto your machine.
 
 Once you have the Workspace on your developer machine follow the steps outlined on the [Workspace Deployment](https://github.com/mobilenik/AWP-Examples/wiki/Workspace-Deployment) page to deploy it to your AppWorks platform environment.
