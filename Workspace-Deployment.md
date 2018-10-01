@@ -18,10 +18,10 @@ On the final summary screen click **Create** to create the new Workspace.
 When the new Workspace opens up, for each of the example projects you want to deploy, right-click on **Projects** and choose **New Project** from the menu.
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/New_Project.png)
 
-Enter the **Name** of the project (in this example it is _Send Email To Many_) and click **Finish**.  Repeat these two steps for each project.
+Enter the **Name** of the project (in this example it is _Send Email To Many_) and click **Finish**.
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/New_Project_Step1.png)
 
-Click the **Synchronize All** button to create the folder structure on the file system of your development system.   When done, click the **Close** button.
+When you have created all of the project folders, click the **Synchronize All** button to create the folder structure on the file system of your development server.   When done, click the **Close** button.
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/Synchronize.png)
 
 In Windows Explorer, navigate to the sync folder of your AppWorks Platform instance.  The path is <install_dir>/defaultInst\cws\sync\system\AWP-Examples
