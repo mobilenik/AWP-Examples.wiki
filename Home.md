@@ -6,7 +6,7 @@ This Workspace will work on AppWorks Platform version 16.4.2 or above.  If you h
 ## Instruction on how to use
 If you want you can clone this repository to your development machine using GitHub Desktop, or simply download it as a Zip file and then expand it onto your machine.
 
-Once you have the files on your developer machine follow the steps outlined here to deploy it to your AppWorks platform environment
+Once you have the files on your developer machine follow the steps outlined on the [Workspace Deployment](sdf) page to deploy it to your AppWorks platform environment
 
 ## Projects
 The Workspace contains the following projects.  There is no need to install them all if you don't want to, you can simply delete the parent folders of the ones you don't want during the deployment.
