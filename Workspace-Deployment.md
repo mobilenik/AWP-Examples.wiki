@@ -4,15 +4,11 @@ These steps assume you are working in the _System_ organization.
 
 ### Create Empty Placeholder Workspace
 Open the Workpace Documents / CWS tool and click the **plus** button to create a new Workspace .
-
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/New_Workspace.png)
-
-
+***
 Give it a **Name** and **Description** of _AWP-Examples_, and click **Next**.
-
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/New_Workspace_Step1.png)
-
-
+***
 Enter a **Project Name** of _Shared Assets_, and a **Package Owner** of _Examples_, and click **Next**.  This project is required, and you will then create further projects for each example that you want to deploy.
 
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/New_Workspace_Step2.png)
@@ -49,5 +45,7 @@ Copy the contents of the Workspace from here into this folder, replacing anythin
 
 
 Finally go back to Explorer, and click **Synchronize All** again.  This will 'read in' all of the configuration to the system, and your Workspace Documents view should update with the entities etc inside each project.
+
+![](https://github.com/mobilenik/AWP-Examples/blob/master/Shared%20Assets/Images/Deployment/WorkspaceAfter.png)
 
 
