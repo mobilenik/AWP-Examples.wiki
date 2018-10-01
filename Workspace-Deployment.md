@@ -1,0 +1,10 @@
+Before following these steps, make sure you have downloaded the Workspace from GitHub and unzipped it onto your development machine, as you will need to copy the files into the file system of your AppWorks server.
+
+### Create Empty Placeholder Workspace
+Open the Workpace Documents / CWS tool and click the **plus** button to create a new Workspace .
+
+Give it a **Name** and **Description** of _AWP-Examples_, and click **Next**.
+
+Enter a **Project Name** of _Shared Assets_, and a **Package Owner** of _Examples_, and click **Next**.  This project is required, but you only have to manually create this first project.
+
+On the final summary screen click **Create** to create the new Workspace.
