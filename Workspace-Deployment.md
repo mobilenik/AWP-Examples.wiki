@@ -5,7 +5,7 @@ These steps assume you are working in the _System_ organization.
 ### Create Empty Placeholder Workspace
 Open the Workpace Documents / CWS tool and click the **plus** button to create a new Workspace.<br/>
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Examples%20Workspace/Shared%20Assets/Images/Deployment/New_Workspace.png)
-https://github.com/mobilenik/AWP-
+
 Give it a **Name** and **Description** of _AWP-Examples_, and click **Next**.<br/>
 ![](https://github.com/mobilenik/AWP-Examples/blob/master/Examples%20Workspace/Shared%20Assets/Images/Deployment/New_Workspace_Step1.png)
 
